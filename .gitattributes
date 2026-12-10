@@ -1,19 +1,29 @@
 # Unity serializes these files as text so changes remain reviewable.
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
 /Assets/**/*.meta text eol=lf
 /Assets/**/*.unity text eol=lf
 /Assets/**/*.asset text eol=lf
+/Assets/**/*.prefab text eol=lf
+/Assets/**/*.mat text eol=lf
+/Assets/**/*.anim text eol=lf
+/Assets/**/*.controller text eol=lf
 /Assets/**/*.cs text eol=lf
 /Assets/**/*.asmdef text eol=lf
+/Assets/**/*.asmref text eol=lf
+/Assets/**/*.inputactions text eol=lf
 /ProjectSettings/*.asset text eol=lf
+/ProjectSettings/ProjectVersion.txt text eol=lf
 /Packages/*.json text eol=lf
+/README.md text eol=lf
+/Docs/**/*.md text eol=lf
+/Docs/**/*.csv text eol=lf
 
 # Preserve binary assets exactly.
 *.png binary
 *.aseprite binary
 *.ogg binary
+*.wav binary
+*.mp3 binary
 *.ttf binary
-*.woff binary
-*.wasm binary
-*.efkefc binary
-*.efkmodel binary
-*.rmmzsave binary
+*.otf binary

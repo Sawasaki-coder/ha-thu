@@ -1,4 +1,5 @@
 # Unity-generated data
+.utmp/
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -6,13 +7,28 @@
 /[Uu]ser[Ss]ettings/
 /[Bb]uild/
 /[Bb]uilds/
-/MemoryCaptures/
-/Recordings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/[Cc]ode[Cc]overage/
+/UIElementsSchema/
+/ExportedObj/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+*.log
+/sysinfo.txt
+/mono_crash.*
+
+# Unity-generated recovery and IDE integration assets
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/Plugins/Editor/JetBrains*
 
 # IDE-generated files
 /.vs/
 /.idea/
+/.gradle/
 /*.csproj
+/*.unityproj
 /*.sln
 /*.slnx
 /*.suo
@@ -22,6 +38,10 @@
 /*.booproj
 /*.opendb
 /*.VC.db
+/*.pdb
+/*.mdb
+/*.tmp
+*.DotSettings.user
 
 # Local operating-system files
 .DS_Store

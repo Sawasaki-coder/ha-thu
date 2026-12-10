@@ -1,0 +1,22 @@
+AssetPath,Kind,WidthPx,HeightPx,SliceCellPx,SourceFile
+Assets/_Game/Art/Characters/Ha/Ha_Home.png,CharacterSheet,384,384,48x96,
+Assets/_Game/Art/Characters/Ha/Ha_Home_Walk.png,CharacterSheet,384,384,48x96,
+Assets/_Game/Art/Characters/Ha/Ha_School.png,CharacterSheet,384,384,48x96,
+Assets/_Game/Art/Characters/Ha/Ha_School_Walk.png,CharacterSheet,384,384,48x96,
+Assets/_Game/Art/Characters/Ha/Ha_WashDishes.png,CharacterSheet,144,384,48x96,
+Assets/_Game/Art/Characters/Thu/Thu_School.png,CharacterSheet,384,384,48x96,
+Assets/_Game/Art/Characters/Thu/Thu_School_Walk.png,CharacterSheet,384,384,48x96,
+Assets/_Game/Art/Environment/Backgrounds/Sky.png,Background,336,144,Single,
+Assets/_Game/Art/Environment/Tilesets/Home/KitchenProps.png,Tileset,768,768,48x48 or manual regions,SourceArt/Environment/Tilesets/Home/KitchenProps.aseprite
+Assets/_Game/Art/Environment/Tilesets/Home/KitchenProps_Layout.png,Tileset,768,768,48x48 or manual regions,
+Assets/_Game/Art/Environment/Tilesets/Home/Stairs.png,Tileset,384,768,48x48 or manual regions,
+Assets/_Game/Art/Environment/Tilesets/Home/Walls.png,Tileset,768,768,48x48 or manual regions,
+Assets/_Game/Art/Environment/Tilesets/Home/WallsAlternate.png,Tileset,768,768,48x48 or manual regions,
+Assets/_Game/Art/Environment/Tilesets/Shared/AllFloor.png,Tileset,768,768,48x48 or manual regions,SourceArt/Environment/Tilesets/Shared/AllFloor.aseprite
+Assets/_Game/Art/Environment/Tilesets/Shared/AllWall.png,Tileset,768,768,48x48 or manual regions,SourceArt/Environment/Tilesets/Shared/AllWall.aseprite
+SourceArt/Archive/HomeGroundFloor/KitchenProps.aseprite,SourceArtVersion,768,768,,
+SourceArt/Archive/HomeGroundFloor/Walls.aseprite,SourceArtVersion,768,768,,
+SourceArt/Archive/HomeGroundFloor/WallsAlternate.aseprite,SourceArtVersion,768,768,,
+SourceArt/Environment/Tilesets/Home/KitchenProps.aseprite,SourceArt,768,768,,
+SourceArt/Environment/Tilesets/Shared/AllFloor.aseprite,SourceArt,768,768,,
+SourceArt/Environment/Tilesets/Shared/AllWall.aseprite,SourceArt,768,768,,

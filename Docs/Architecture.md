@@ -1,6 +1,6 @@
 # Kiến trúc thư mục
 
-Nội dung game nằm dưới `Assets/_Game`. Tài nguyên bên ngoài nằm dưới `Assets/ThirdParty` khi được đưa vào Unity. File làm việc của họa sĩ, tài liệu và bản RPG Maker được đặt ngoài `Assets` để tách khỏi nội dung Unity import.
+Nội dung game nằm dưới `Assets/_Game`. Tài nguyên bên ngoài nằm dưới `Assets/ThirdParty` khi được bổ sung. File Aseprite nằm trong `SourceArt`, tài liệu nằm trong `Docs`; Unity chỉ import các tài nguyên cần dùng trong `Assets`.
 
 Đây là cách tổ chức cho một game indie 2D; các thư mục gameplay đã được chuẩn bị, chưa chứa hệ thống gameplay được lập trình sẵn.
 
@@ -54,10 +54,10 @@ Code gọi `UnityEditor` đặt trong `_Game/Editor`. Chỉ thêm assembly defin
 ## Quy tắc làm việc
 
 - Dùng tên tiếng Anh, chữ ASCII và PascalCase cho thư mục; dùng `Character_Outfit_Action` cho sprite và `Location_Area` cho scene khi cần phân biệt.
-- Giữ phần đuôi file đúng loại. Đã sửa tên có hai dấu chấm như `All_wall..png` thành `AllWall.png`.
+- Giữ phần đuôi file đúng loại và tránh tên trùng hoặc nhiều dấu chấm liên tiếp.
 - Di chuyển/đổi tên asset trong cửa sổ Project của Unity. Nếu di chuyển bằng công cụ ngoài, di chuyển cả file `.meta` tương ứng, bao gồm `.meta` của thư mục.
-- Commit `Assets`, `Packages`, `ProjectSettings`, `SourceArt`, `Docs` và `Legacy`. Các thư mục trống dùng `.gitkeep` để tồn tại sau khi clone.
+- Commit `Assets`, `Packages`, `ProjectSettings`, `SourceArt` và `Docs`. Các thư mục trống dùng `.gitkeep` để tồn tại sau khi clone.
 - Đặt cấu hình render trong `Settings/Rendering`, input trong `Settings/Input`, preset import trong `Settings/Presets`.
-- Chỉ đưa tài nguyên cần cho bản Unity vào `Assets`. Bản RPG Maker, map JSON và plugin cũ ở `Legacy` để tham chiếu khi port.
+- Chỉ đưa tài nguyên dùng trong Unity vào `Assets`. Không đặt file thiết kế, cache, bản build hoặc mã của engine khác vào thư viện asset.
 
 Tham khảo: [Unity — tổ chức project](https://unity.com/how-to/organizing-your-project), [Unity — metadata và GUID](https://docs.unity3d.com/6000.5/Documentation/Manual/AssetMetadata.html).
